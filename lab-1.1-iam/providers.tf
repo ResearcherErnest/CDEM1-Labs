@@ -17,7 +17,7 @@ provider "aws" {
       Lab         = "1.1"
       Environment = var.environment
       ManagedBy   = "terraform"
-      Owner       = "DataEngineering"
+      Owner       = var.owner_name
       CostCenter  = "Training"
     }
   }

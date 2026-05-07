@@ -17,3 +17,9 @@ variable "environment" {
   type    = string
   default = "lab"
 }
+
+variable "owner_name" {
+  type        = string
+  description = "Owner name used for default AWS resource tags"
+  default     = "DataEngineer"
+}
