@@ -18,6 +18,12 @@ variable "environment" {
   default = "lab"
 }
 
+variable "owner_name" {
+  type        = string
+  description = "Owner name used for default AWS resource tags"
+  default     = "DataEngineer"
+}
+
 variable "data_engineer_role_arn" {
   type        = string
   description = "ARN of the Data Engineer IAM Role created in Lab 1.1"
